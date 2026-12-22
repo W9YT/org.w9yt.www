@@ -7,6 +7,7 @@
 
 <Profile
     name="Jimmy Chen"
+    photo="/assets/profile/chen_jimmy.jpg"
     department="The Information School; College of Computing & Artificial Intelligence"
     position={position}
     email="jchen2785@wisc.edu"
