@@ -3,6 +3,8 @@
 
     import Behdad from '$lib/composite/profiles/+behdad.svelte';
 	import Bouvy from '$lib/composite/profiles/+bouvy.svelte';
+    import Chen from '$lib/composite/profiles/+chen.svelte';
+    import Connelly from '$lib/composite/profiles/+connelly.svelte';
 	import Culek from '$lib/composite/profiles/+culek.svelte';
 	import Czerwonka from '$lib/composite/profiles/+czerwonka.svelte';
 	import Daruwalla from '$lib/composite/profiles/+daruwalla.svelte';
@@ -18,6 +20,8 @@
     const profiles: Record<string, typeof Behdad> = {
         Behdad,
         Bouvy,
+        Chen,
+        Connelly,
         Culek,
         Czerwonka,
         Daruwalla,
