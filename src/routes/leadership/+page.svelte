@@ -19,6 +19,8 @@
 	import Standaert from '$lib/composite/profiles/+standaert.svelte';
 	import Stephens from '$lib/composite/profiles/+stephens.svelte';
 	import SEO from '$lib/SEO.svelte';
+	import Chen from '$lib/composite/profiles/+chen.svelte';
+	import Connelly from '$lib/composite/profiles/+Connelly.svelte';
 
 	const years = Array.from({ length: maxYear - 2022 + 1 }, (_, i) => 2022 + i).reverse();
 </script>
@@ -50,6 +52,8 @@
 		<Tabs.Content value="2027">
 			<Behdad/>
 			<Czerwonka/>
+			<Connelly/>
+			<Chen/>
 			<Standaert/>
 			<Berg/>
 			<Gibson/>
